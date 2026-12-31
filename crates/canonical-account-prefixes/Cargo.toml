@@ -2,7 +2,7 @@
 name = "canonical-account-prefixes"
 version = "0.1.0"
 edition = "2021"
-authors = ["Kevin Rodriguez <_@kevinrodriguez.io>"]
+authors = ["Stackoverthought"]
 description = "A lib to make canonical constants in Solana and Anchor."
 license = "MIT"
 repository = "https://github.com/kevinrodriguez-io/canonical-account-prefixes"
